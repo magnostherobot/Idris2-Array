@@ -3,8 +3,9 @@ env.sh
 .build/
 build/
 depends/
-*.ipkg
 
 *.idr~
 *.o
 *.so
+
+result

@@ -11,6 +11,7 @@ clean :
 	$(RM) *.idr~ $(TRGT) *.o *.s *.ll *.bc -r build/
 
 install : $(TRGT)
-	install libidrarray.so /lib
+	install -d $(PREFIX)/lib
+	install libidrarray.so $(PREFIX)/lib
 
 .PHONY : default all clean install

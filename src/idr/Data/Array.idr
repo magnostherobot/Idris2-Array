@@ -8,7 +8,7 @@ import public Data.Array.Types
 import Data.Array.Primitives
 
 Cast (Fin n) Int where
-  cast = cast . the Nat . cast
+  cast x = cast (the Nat $ cast x)
 
 appendAnyPtr : {n : _} -> HasIO io =>
                (1 _ : Arr n AnyPtr) -> AnyPtr -> io $ Arr (S n) AnyPtr

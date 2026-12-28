@@ -1,4 +1,4 @@
-package my-pkg
+package array
 -- version =
 authors = "Matt Polzin"
 -- maintainers =

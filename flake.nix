@@ -25,7 +25,7 @@
         };
 
         array-idr = buildIdris' {
-          ipkgName = "test";
+          ipkgName = "array";
           src = ./src/idr;
           idrisLibraries = [];
           buildInputs = [ array-c ];
